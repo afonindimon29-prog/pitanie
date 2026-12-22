@@ -14,7 +14,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
-section{padding:24px max(5vw,16px)}section>*{max-width:1080px;margin-inline:auto}
+section{padding:24px max(16px,5%,(100% - 1080px)/2)}
 h1,h2,h3,p{margin:0}h2{font:800 34px/1.05 var(--head)}
 button,input,select,textarea{font:inherit;color:inherit}
 button{min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:10px;background:none;font-weight:600;cursor:pointer}
@@ -31,7 +31,7 @@ label{display:block;font-size:14px;font-weight:500}label>input,label>select{marg
 <style>
 #hero{background:var(--hero);color:var(--on);padding-block:12px 24px}
 #hero button{border-color:transparent}#hero :focus-visible{outline-color:var(--on)}
-.nav{display:flex;align-items:center;gap:4px;margin-inline:auto}
+.nav{display:flex;align-items:center;gap:4px}
 .nav h1{font:600 17px/1.2 "Golos Text",sans-serif;flex:1;text-align:center}
 .nav button{width:44px;padding:0;font-size:24px;line-height:1}
 .sum{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-top:6px}
@@ -39,8 +39,8 @@ label{display:block;font-size:14px;font-weight:500}label>input,label>select{marg
 #bigl{font-weight:600}#sub{text-align:right;font-size:15px;line-height:1.35}
 #hero #setgoal{background:var(--on);color:#fff;margin-top:12px}
 .bb{display:flex;align-items:center;height:148px;margin-top:12px}
-.bb .grip{width:18px;height:12px;background:linear-gradient(#f7f7f3,#8f8f86);margin-left:calc(-1*max(5vw,16px));width:calc(max(5vw,16px) + 10px)}
-.bb .col{width:12px;height:44px;border-radius:3px;background:linear-gradient(#fbfbf7,#7d7d75)}
+#hero{overflow-x:clip}.bb .grip{flex:none;height:12px;background:linear-gradient(#f7f7f3,#8f8f86);width:100vw;margin-left:calc(10px - 100vw)}
+.bb .col{flex:none;width:12px;height:44px;border-radius:3px;background:linear-gradient(#fbfbf7,#7d7d75)}
 #sl{position:relative;flex:1;height:100%;display:flex;align-items:center;gap:2px}
 #sl::before{content:"";position:absolute;inset:calc(50% - 12px) 0 auto 0;height:24px;border-radius:0 5px 5px 0;background:linear-gradient(#fbfbf7,#94948b)}
 #hero #sl button{position:relative;flex:none;min-height:0;padding:0;border:0;border-radius:8px;color:#fff;font:800 22px/1 var(--head);overflow:hidden;box-shadow:inset 3px 0 rgb(255 255 255/.28),inset -4px 0 rgb(0 0 0/.25);transition:transform .15s}
@@ -63,7 +63,7 @@ label{display:block;font-size:14px;font-weight:500}label>input,label>select{marg
 #say{min-height:100px;resize:vertical;font-size:17px;border-color:var(--ink)}
 #in .row{margin-top:10px}#in .go{flex:1;min-width:130px;min-height:52px;font-size:17px}
 .big{min-height:52px;display:flex;align-items:center;gap:8px}
-#see{list-style:none;margin:8px auto 0;padding:0;font-size:15px}#see li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}#see .no{color:light-dark(#b0142b,#ff8c98)}
+#see{list-style:none;margin:8px 0 0;padding:0;font-size:15px}#see li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}#see .no{color:light-dark(#b0142b,#ff8c98)}
 #ai{margin-top:14px;font-size:15px}#ai summary{cursor:pointer;font-weight:600;padding-block:8px}#ai p{max-width:62ch}#ai button{margin-top:10px}
 #hint{font-size:14px;flex:1}#man{border-color:var(--line);font-size:15px;padding-inline:12px}
 </style>
@@ -145,7 +145,7 @@ th{font-size:13px;font-weight:500;color:var(--dim)}th:first-child,td:first-child
 </section>
 
 <style>
-#goal{background:var(--hero);color:var(--on)}#goal input,#goal select{background:#fff;color:#17150e;border-color:rgb(23 21 14/.35);color-scheme:light}
+#goal{background:var(--hero);color:var(--on)}#goal button:not(.go){border-color:var(--on)}#goal input,#goal select{background:#fff;color:#17150e;border-color:rgb(23 21 14/.35);color-scheme:light}
 #gf{margin-top:14px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.g .wide{grid-column:1/-1}
 #goal h3{font:800 24px/1.1 var(--head);margin:22px 0 10px}#goal .go{margin-top:16px;min-height:52px}
 #goal .src{font-size:14px;margin-top:18px;max-width:70ch}
@@ -584,7 +584,7 @@ async function camOn(){if(!navigator.mediaDevices?.getUserMedia)return;let st;tr
  while(B.cam===st){try{const c=await scan(v,[1000]);if(c&&B.cam===st){navigator.vibrate?.(60);bcGot(c);return}}catch{camOff();msg('Сканер не загрузился. Впиши цифры под штрихкодом.');return}await new Promise(r=>setTimeout(r,150))}}
 async function lookup(code,signal){const stop=new AbortController(),t=setTimeout(()=>stop.abort(),9000);signal.addEventListener('abort',()=>stop.abort());let r;
  try{r=await fetch('https://world.openfoodfacts.org/api/v2/product/'+code+'.json?fields=product_name,product_name_ru,brands,nutriments,product_quantity,serving_quantity&app_name=pitanie',{signal:stop.signal})}catch{throw{text:navigator.onLine===false?'Нет интернета.':'База товаров не ответила.'}}finally{clearTimeout(t)}
- if(r.status===404)return null;if(!r.ok)throw{text:'База товаров не ответила.'};const j=await r.json().catch(()=>null),p=j?.product;if(!p)return null;const n=p.nutriments||{},name=String(p.product_name_ru||p.product_name||'').trim(),br=String(p.brands||'').split(',')[0].trim();
+ if(r.status===404)return null;if(!r.ok)throw{text:'База товаров не ответила.'};const j=await r.json().catch(()=>null),p=j?.product;if(!p)return null;const n=p.nutriments||{},name=[p.product_name_ru,p.product_name].map(x=>String(x||'').trim()).find(x=>x&&!/^\d+$/.test(x))||'',br=String(p.brands||'').split(',')[0].trim();
  return{name:[name,br&&!name.toLowerCase().includes(br.toLowerCase())?br:''].filter(Boolean).join(', ').slice(0,90),kcal:n['energy-kcal_100g']??(n.energy_100g?n.energy_100g/4.184:''),p:n.proteins_100g,f:n.fat_100g,c:n.carbohydrates_100g,pack:num(p.product_quantity),serv:num(p.serving_quantity)}}
 
 /* резервная копия */
