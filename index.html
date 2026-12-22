@@ -4,69 +4,114 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Дневник питания</title>
-<meta name="theme-color" content="#ffd21f"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Питание"><meta name="robots" content="noindex">
-<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAYFBMVEX/3x7/3Bb/2h7/1hr/0iD/0h/+0h//0hz+0B/80CD5ySO1qnK3mm2ampKampGZmpOZkGyOjXbeYzBcY3AhSMQeR8h8Rn0dRslGLCMqJx0PPdPQITbPHzbSGDHMFTchHB2G0nGpAAAE60lEQVR4Xu2d65KrKhCFEUKENl5itEw0W9//LXc5t6ORi1sRzZz+/k5NsWZN0yg0LeFvCHlDzSjaGxgevkCnfYFO+wKd9sXvdFro7BPan2yOxWlBCQclgtDdVJtFCwp5oyEHurmlGoyiBcmbtn0qads230u1SbQgeftsGrXoZ9PsptogWlBonzrJPU2bk13i2uQ0zVuT5l427BLWetGCgiYwftjLaoNoYje6zXfJeyjaF/9rp4VUsZH1bpwWkgUKmNxGthPRJx7A5Tohg4BtotqFaMngWtQKyhsEW6h2IPrEoKirsphS1cUmqteLFmco6qKsVBR1ARtEyHrRMrjWhVJyVfWq2dl5DlktWoZQVGqfP1Vf3If1etHBRW90L/p6SNGG6Kiqsr65D2oHTqPoWaDTCjCmv/EYHi9Pryve472JFpKTEXT5ZqAv0YITyAdkOdDFL8WeRAsO2aMb8bgDXfjc6ke04HDvHi90D1jotRfR4qzQ/Fiu2otoSbKJzz3d/bzoudWLaA6vofFFtyysvYgmudLox6PLyJK56Ee0Ojr6+Fg0Ff2I1jqNojn/OLyw7am3OTW+1369uaDT3FTDhE7rUh5ORJyImD0we2j42ELAxQUXFzUYHl53mHAi4kTEiWgGX2x1JwGYPTB7YPbA7DEGd5j+gTdeXE78NMHXtth05An8NP43EM6FCFU4Ex0YV0Tl2BPGsgkXjKmvKswon25zCcxW7yGB6k8CpHrsV0I2NJsIBlGiJvtj2Z9+/mmSJLnV+hKmqqyKJIlv2g1IzdCvRMAGZhMGqZo4nSM6Ta2i4zTVi9YMPiUaVJ0RSOMkjlV/sCvRSWpwWjnyhDhJ0ui/CCFRmsRKfIlWj/5KkibyJ0CI9peOJTpOUmDfJSJE+4eiaG326CfULEZOp7pfObLT7zIR4wTC7wWmF63+Dx3L6XHKY1GaqpeleXl65Yo4L08ncRrJH6M54SxKNMvSvBUxti3jLlbEJJKDpw9y4kz30DLnbBwArsZnj/oGAPoHpnnPSwAsHNTxEc5PnKkIgzmig9Ba1RuEgf7ENlCOPSE8jZ7yPs45Vch5VQhgFc3AVKQilYO/Mi51euPXLRXO3lzwSA5PbPHE1gZmDzwJMIDhgeGB4TEATwL+AcwemD0we2D2wPpprJ/GyhqsrMHKGqyswcqao99H/GWXKI97XZVqLwbnxxUt6fSq+2dIw3lJHwcv74iCwkN1Ot7lyxoLeBHdt2acqu4WBoenm5+cSwr3cf+GrrsvC2h/ormgHLL7kHxp+wZvTnMuOCV0ACH63sU2/MT0B2J0zilX9H/xKNodKBr7MO29LeYumj0eMx9QdGZu8nc7YpM/BoZK5IO2UxQyuOmtLqsChtVHblidp4Xs25pq2m2W5RZ9Kx2I5jLoVRflhKKo6sx9RDsR/alaSbFBf1BHorlk7HK9Tbls0vTWjdOcSx4oCuyCIHSeot3smn69mCp7ZstFncPsrM8e9jGcg6J98ducpjCjTdcuX+zQO825aCyqm+fybYA1GERbK2T3+vSF2en+cp/2olzTtDt9GcUomvdfdOm/naPi2bYr9ojWYYrpXjX0XylS8Wzy889lKs9YRAtCdVcNbL+6IRbR/RachuVbcauxidZdc1je0tgBM0QfDxTtC3TaF+i0L9BpX6DTvnhLp/8C+4lCKgM6tB0AAAAASUVORK5CYII="><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAYFBMVEX/3x7/3Bb/2h7/1hr/0iD/0h/+0h//0hz+0B/80CD5ySO1qnK3mm2ampKampGZmpOZkGyOjXbeYzBcY3AhSMQeR8h8Rn0dRslGLCMqJx0PPdPQITbPHzbSGDHMFTchHB2G0nGpAAAE60lEQVR4Xu2d65KrKhCFEUKENl5itEw0W9//LXc5t6ORi1sRzZz+/k5NsWZN0yg0LeFvCHlDzSjaGxgevkCnfYFO+wKd9sXvdFro7BPan2yOxWlBCQclgtDdVJtFCwp5oyEHurmlGoyiBcmbtn0qads230u1SbQgeftsGrXoZ9PsptogWlBonzrJPU2bk13i2uQ0zVuT5l427BLWetGCgiYwftjLaoNoYje6zXfJeyjaF/9rp4VUsZH1bpwWkgUKmNxGthPRJx7A5Tohg4BtotqFaMngWtQKyhsEW6h2IPrEoKirsphS1cUmqteLFmco6qKsVBR1ARtEyHrRMrjWhVJyVfWq2dl5DlktWoZQVGqfP1Vf3If1etHBRW90L/p6SNGG6Kiqsr65D2oHTqPoWaDTCjCmv/EYHi9Pryve472JFpKTEXT5ZqAv0YITyAdkOdDFL8WeRAsO2aMb8bgDXfjc6ke04HDvHi90D1jotRfR4qzQ/Fiu2otoSbKJzz3d/bzoudWLaA6vofFFtyysvYgmudLox6PLyJK56Ee0Ojr6+Fg0Ff2I1jqNojn/OLyw7am3OTW+1369uaDT3FTDhE7rUh5ORJyImD0we2j42ELAxQUXFzUYHl53mHAi4kTEiWgGX2x1JwGYPTB7YPbA7DEGd5j+gTdeXE78NMHXtth05An8NP43EM6FCFU4Ex0YV0Tl2BPGsgkXjKmvKswon25zCcxW7yGB6k8CpHrsV0I2NJsIBlGiJvtj2Z9+/mmSJLnV+hKmqqyKJIlv2g1IzdCvRMAGZhMGqZo4nSM6Ta2i4zTVi9YMPiUaVJ0RSOMkjlV/sCvRSWpwWjnyhDhJ0ui/CCFRmsRKfIlWj/5KkibyJ0CI9peOJTpOUmDfJSJE+4eiaG326CfULEZOp7pfObLT7zIR4wTC7wWmF63+Dx3L6XHKY1GaqpeleXl65Yo4L08ncRrJH6M54SxKNMvSvBUxti3jLlbEJJKDpw9y4kz30DLnbBwArsZnj/oGAPoHpnnPSwAsHNTxEc5PnKkIgzmig9Ba1RuEgf7ENlCOPSE8jZ7yPs45Vch5VQhgFc3AVKQilYO/Mi51euPXLRXO3lzwSA5PbPHE1gZmDzwJMIDhgeGB4TEATwL+AcwemD0we2D2wPpprJ/GyhqsrMHKGqyswcqao99H/GWXKI97XZVqLwbnxxUt6fSq+2dIw3lJHwcv74iCwkN1Ot7lyxoLeBHdt2acqu4WBoenm5+cSwr3cf+GrrsvC2h/ormgHLL7kHxp+wZvTnMuOCV0ACH63sU2/MT0B2J0zilX9H/xKNodKBr7MO29LeYumj0eMx9QdGZu8nc7YpM/BoZK5IO2UxQyuOmtLqsChtVHblidp4Xs25pq2m2W5RZ9Kx2I5jLoVRflhKKo6sx9RDsR/alaSbFBf1BHorlk7HK9Tbls0vTWjdOcSx4oCuyCIHSeot3smn69mCp7ZstFncPsrM8e9jGcg6J98ducpjCjTdcuX+zQO825aCyqm+fybYA1GERbK2T3+vSF2en+cp/2olzTtDt9GcUomvdfdOm/naPi2bYr9ojWYYrpXjX0XylS8Wzy889lKs9YRAtCdVcNbL+6IRbR/RachuVbcauxidZdc1je0tgBM0QfDxTtC3TaF+i0L9BpX6DTvnhLp/8C+4lCKgM6tB0AAAAASUVORK5CYII=">
+<meta name="theme-color" content="#323236"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Питание"><meta name="robots" content="noindex">
+<link rel="icon" href="data:image/png;base64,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"><link rel="apple-touch-icon" href="data:image/png;base64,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">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Rubik+Wet+Paint&display=swap">
 <style>
-/* Жёлтое поле, стальной гриф, блины соревновательных цветов: чем больше приём пищи, тем больше блин */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#171510);--ink:light-dark(#17150e,#f5f0df);--dim:light-dark(#5f5a49,#b5ad94);--soft:light-dark(#fff5c9,#25200f);--line:light-dark(#d9d3bd,#474030);--hero:light-dark(#ffd21f,#ecbd0a);--on:#17150e;--red:#cf1f36;--blue:light-dark(#1d46c9,#7f9bff);--head:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Серый бетон, кислотный #4fff00, шипы и каракули на полях. Палитра одна для любой темы телефона */
+:root{color-scheme:dark;--g:#4fff00;--k:#141416;--bg:#323236;--field:#232326;--btn:#4b4b51;--ink:#f1f1f3;--dim:#b9b9bf;--line:#606067;--acc:#4fff00;--pt:#4fff00;--foc:#4fff00;--drip:"Rubik Wet Paint","Rubik",Impact,sans-serif}
+#in,#meals,#weight{color-scheme:light;--bg:#c6c6ca;--field:#e6e6e9;--btn:#e6e6e9;--ink:#141416;--dim:#3f3f45;--line:#8b8b92;--acc:#141416;--foc:#141416}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
-section{padding:24px max(16px,5%,(100% - 1080px)/2)}
-h1,h2,h3,p{margin:0}h2{font:800 34px/1.05 var(--head)}
+body{margin:0;background:#323236;color:var(--ink);font:16px/1.5 "Rubik",system-ui,sans-serif;overflow-x:clip}
+section{position:relative;padding:30px max(16px,5%,(100% - 1080px)/2) 40px;background-color:var(--bg);color:var(--ink)}
+#fast::before,#meals::before,#week::before,#weight::before,#goal::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:11px;background:conic-gradient(from 135deg at top,var(--bg) 90deg,#0000 0) 0 0/22px 11px repeat-x;pointer-events:none;z-index:1}
+#in,#meals,#weight{background-image:radial-gradient(rgb(0 0 0/.11) 1.2px,#0000 1.7px);background-size:7px 7px}
+#hero,#goal{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='260' fill='none' stroke='%23404046' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M44 22l9 20 22 2-17 14 6 21-20-12-19 13 5-22-17-14 22-2z'/%3E%3Cpath d='M150 30l20 22M171 29l-22 24M182 30l20 22M203 29l-22 24M214 30l20 22M235 29l-22 24'/%3E%3Cpath d='M300 70l-24 36h18l-14 36 34-44h-19l17-28z'/%3E%3Cpath d='M40 170h58a13 13 0 1 0-12-19M40 170a9 9 0 0 1 0-18h34'/%3E%3Cpath d='M150 128c26-10 44 6 40 24s-34 20-36 4 20-18 24-6'/%3E%3Cpath d='M214 196l12-24 12 24 12-24 12 24 12-24 12 24'/%3E%3Cpath d='M112 214l16 18M129 213l-18 20'/%3E%3C/svg%3E")}
+h1,h2,h3,p{margin:0}
+h2{width:fit-content;padding:7px 18px 9px 14px;background:var(--g);color:var(--k);font:400 29px/1.1 var(--drip);transform:rotate(-1.6deg);clip-path:polygon(0 9%,1.5% 0,34% 3%,99% 0,97.6% 30%,100% 52%,98% 78%,99.5% 97%,60% 100%,2% 95%,1% 60%)}
+h3{font:700 19px/1.2 "Rubik",sans-serif}
 button,input,select,textarea{font:inherit;color:inherit}
-button{min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:10px;background:none;font-weight:600;cursor:pointer}
-button.go{background:var(--red);border-color:var(--red);color:#fff}button:disabled{opacity:.5;cursor:default}
-input,select,textarea{width:100%;min-height:44px;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px}
+button{min-height:44px;padding:8px 16px;border:2px solid var(--k);border-radius:4px;background:var(--btn);box-shadow:3px 3px 0 var(--k);font-weight:500;cursor:pointer}
+button:active{transform:translate(3px,3px);box-shadow:none}
+button.go{background:var(--g);color:var(--k);font-weight:700}button:disabled{opacity:.4;cursor:default}
+input,select,textarea{width:100%;min-height:44px;padding:9px 12px;border:2px solid var(--line);border-radius:4px;background:var(--field);font-size:16px}
+::placeholder{color:var(--dim);opacity:1}
 label{display:block;font-size:14px;font-weight:500}label>input,label>select{margin-top:4px;font-weight:400}
-:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-[hidden]{display:none!important}.dim{color:var(--dim)}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.scroll{overflow-x:auto}
+:focus-visible{outline:3px solid var(--foc);outline-offset:2px}
+[hidden]{display:none!important}.dim{color:var(--dim)}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.scroll{overflow-x:auto}
+/* шапка */
+#hero{padding-block:12px 40px;overflow-x:clip}
+#hero::after{content:"";position:absolute;inset:auto 0 0;height:16px;background:repeating-conic-gradient(var(--g) 0 25%,var(--k) 0 50%) 0 0/16px 16px}
+.nav{display:flex;align-items:center;gap:4px}.nav h1{font:500 17px/1.2 "Rubik",sans-serif;flex:1;text-align:center}
+.nav button{width:44px;padding:0;font-size:26px;line-height:1;border:0;background:none;box-shadow:none;color:var(--g)}
+.sum{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-top:6px}
+#big{font:400 clamp(62px,18vw,136px)/1 var(--drip);color:var(--g);text-shadow:4px 4px 0 var(--k);font-variant-numeric:tabular-nums;white-space:nowrap}
+#bigl{font-weight:500}.side{flex:none;text-align:right}#sub{font-size:14px;line-height:1.35}
+#sk{display:block;width:clamp(74px,20vw,124px);margin:0 0 4px auto;transform:rotate(5deg);overflow:visible}
+#sk .hair{transform-origin:50px 46px;transform:scaleY(calc(.22 + .78*var(--p,0)));transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+#sk .ok{display:none}.full #sk .ok{display:inline}.full #sk .no{display:none}
+#setgoal{margin-top:12px;background:var(--g);color:var(--k);font-weight:700}
+.bb{display:flex;align-items:center;height:150px;margin-top:22px}
+.bb .grip{flex:none;height:28px;width:100vw;margin-left:calc(10px - 100vw);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='28' fill='none' stroke='%23b9b9bf' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M0 14q11.5-7 23 0t23 0M0 14q11.5 7 23 0t23 0M16 4l13 20M29 4L16 24'/%3E%3C/svg%3E") right center/46px 28px repeat-x}
+.bb .col{flex:none;width:13px;height:48px;border:2px solid var(--k);border-radius:2px;background:#8b8b92}
+#sl{position:relative;flex:1;height:100%;display:flex;align-items:center;gap:3px}
+#sl::before{content:"";position:absolute;inset:calc(50% - 12px) 0 auto 0;height:24px;border:2px solid var(--k);border-left:0;border-radius:0 4px 4px 0;background:repeating-linear-gradient(115deg,#8b8b92 0 9px,#7d7d84 9px 18px)}
+#sl button{--s:14px;position:relative;flex:none;min-height:0;padding:0;border:0;border-radius:0;box-shadow:none;color:var(--k);font:700 19px/1 "Rubik",sans-serif;overflow:hidden;transition:transform .15s;-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/var(--s) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/var(--s) 51% repeat-x;mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/var(--s) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/var(--s) 51% repeat-x}
+#sl button:hover{transform:translateY(-4px)}
+.w4{height:100%;background:var(--g)}.w3{height:86%;background:#ececef}.w2{height:70%;background:#a8a8ae}.w1{height:52%;background:#7e7e85}
+.mac{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.mac b{display:block;font:700 clamp(15px,4.3vw,24px)/1.1 "Rubik",sans-serif;white-space:nowrap}.mac span{font-size:14px;color:var(--dim)}
+.mac i{display:block;height:12px;margin-top:6px;border:2px solid var(--k);background:var(--field)}.mac i::after{content:"";display:block;height:100%;width:var(--v,0%);background:repeating-linear-gradient(115deg,var(--g) 0 7px,#3bc400 7px 10px)}
+/* ввод */
+#in{padding-block:26px 34px}#say{min-height:100px;resize:vertical;font-size:17px;border-color:var(--k);box-shadow:3px 3px 0 var(--k)}
+#in .row{margin-top:14px}#in .go{flex:1;min-width:130px;min-height:52px;font-size:18px}.big{min-height:52px;display:flex;align-items:center;gap:8px}
+#see{list-style:none;margin:10px 0 0;padding:0;font-size:15px}#see li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}#see .no{font-weight:700;text-decoration:underline wavy 1px;text-underline-offset:4px}
+#ai{margin-top:14px;font-size:15px}#ai summary{cursor:pointer;font-weight:500;padding-block:8px}#ai p{max-width:62ch}#ai button{margin-top:12px}
+#hint{font-size:14px;flex:1}#man{font-size:15px;padding-inline:12px}
+/* одним тапом */
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:18px}
+.chips button{display:flex;flex-direction:column;justify-content:space-between;text-align:left;padding:10px 12px;background:var(--field);font-weight:400;font-size:15px;line-height:1.3;gap:8px;transform:rotate(-.7deg)}
+.chips button:nth-child(3n+2){transform:rotate(.8deg)}.chips button:nth-child(3n){transform:rotate(-.2deg)}
+.chips button:hover{border-color:var(--g)}.chips button:active{transform:translate(3px,3px)}.chips b{font:700 20px/1.1 "Rubik",sans-serif;color:var(--g)}.chips small{font-size:13px;color:var(--dim)}
+#fast h3{margin-top:24px}#more{margin-top:18px}
+/* список */
+#list{margin-top:12px}
+.m{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;border:0;border-bottom:2px solid var(--line);border-radius:0;background:none;box-shadow:none;padding:14px 0;font-weight:400;align-items:start}.m:active{transform:none}
+.m .dot{width:16px;height:34px;border:2px solid var(--k);margin-top:3px}.m b{font-weight:500}.m p{font-size:14px;color:var(--dim);line-height:1.4}.m .k{font:700 24px/1.2 "Rubik",sans-serif;text-align:right}
+.empty{padding:18px 0 6px}.empty button{margin-top:14px}
+/* 14 дней */
+#wk{position:relative;display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;height:190px;margin-top:34px}
+#wk button{display:flex;flex-direction:column;justify-content:end;align-items:stretch;padding:0;border:0;border-radius:0;background:none;box-shadow:none;font:500 13px/1 "Rubik",sans-serif;height:190px}#wk button:active{transform:none}
+#wk i{display:block;background:var(--g);min-height:2px}#wk span{padding-top:8px;height:24px;flex:none;text-align:center;color:var(--dim)}
+#wk .on span{color:var(--g);text-decoration:underline;text-underline-offset:3px}#wk .hole i{background:var(--line)}
+#gl{position:absolute;left:0;right:0;border-top:2px dashed var(--ink);pointer-events:none}#gl em{position:absolute;right:0;bottom:4px;font:500 14px/1 "Rubik",sans-serif}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:18px}th,td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right;font-size:15px;white-space:nowrap}
+th{font-size:13px;font-weight:500;color:var(--dim)}th:first-child,td:first-child{text-align:left;padding-left:0}th:last-child,td:last-child{padding-right:0}
+/* вес */
+.wt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:18px;align-items:start}
+.wt form{display:flex;gap:12px}.wt form input{max-width:140px}#wv{margin-top:16px}#wb{margin-top:14px}
+#wc{display:block;width:100%;height:190px}#wc text{font:700 15px "Rubik",sans-serif;fill:var(--ink)}
+/* цель */
+#gf{margin-top:18px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.g .wide{grid-column:1/-1}
+#goal h3{margin:26px 0 10px}#goal .go{margin-top:18px;min-height:52px;font-size:17px}#goal .src{font-size:14px;color:var(--dim);margin-top:22px;max-width:70ch}
+@media(min-width:760px){#gf .g{grid-template-columns:repeat(4,minmax(0,1fr))}.g .wide{grid-column:span 2}}
+/* окна */
+dialog{width:min(520px,calc(100vw - 24px));max-height:92dvh;overflow:auto;border:3px solid var(--g);border-radius:4px;padding:20px;background:var(--bg);color:var(--ink)}dialog::backdrop{background:rgb(10 10 12/.72)}
+dialog .g{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}dialog .g.two{grid-template-columns:repeat(2,minmax(0,1fr))}dialog .g input{padding-inline:8px}
+#e-items{font-size:14px;margin:12px 0 0;padding:0;list-style:none}#e-items li{display:flex;align-items:center;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}#e-items span:first-child{flex:1}#e-items input{width:76px;flex:none;text-align:right}#e-items b{flex:none;width:74px;text-align:right;font-weight:500}
+#e-x{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:8px}#e-x button{padding:4px}
+dialog .row{margin-top:16px}dialog .fix{display:flex;gap:10px;margin-top:6px}.fix input{flex:1}.fix button{flex:none;padding-inline:12px}dialog p{margin-top:12px;font-size:14px}
+#bc h2{font-size:25px}#b-cam{position:relative;margin-top:14px;border:2px solid var(--k);overflow:hidden;background:#000;aspect-ratio:4/3}#b-cam video{width:100%;height:100%;object-fit:cover;display:block}
+#b-cam i{position:absolute;left:8%;right:8%;top:50%;height:3px;background:var(--g)}
+#b-find{display:grid;gap:14px;margin-top:14px}#b-find .fix{margin:0}#b-form h3{font:500 14px/1.3 "Rubik",sans-serif;margin:14px 0 0}
+#b-q{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#b-q button{padding:6px 12px}
+#b-sum{font-size:15px}#b-sum b{font:700 30px/1.1 "Rubik",sans-serif;color:var(--g)}#bc label{margin-top:12px}#bc .g label{margin:0}
+#toast{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);display:flex;gap:12px;align-items:center;padding:6px 6px 6px 16px;border:2px solid var(--k);border-radius:4px;background:var(--g);color:var(--k);box-shadow:4px 4px 0 var(--k);z-index:9;font-size:15px;font-weight:500}
+#toast button{border:0;background:none;box-shadow:none;text-decoration:underline;padding-inline:10px}#toast span{padding-block:8px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<style>
-#hero{background:var(--hero);color:var(--on);padding-block:12px 24px}
-#hero button{border-color:transparent}#hero :focus-visible{outline-color:var(--on)}
-.nav{display:flex;align-items:center;gap:4px}
-.nav h1{font:600 17px/1.2 "Golos Text",sans-serif;flex:1;text-align:center}
-.nav button{width:44px;padding:0;font-size:24px;line-height:1}
-.sum{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-top:6px}
-#big{font:800 clamp(76px,21vw,132px)/.82 var(--head);font-variant-numeric:tabular-nums}
-#bigl{font-weight:600}#sub{text-align:right;font-size:15px;line-height:1.35}
-#hero #setgoal{background:var(--on);color:#fff;margin-top:12px}
-.bb{display:flex;align-items:center;height:148px;margin-top:12px}
-#hero{overflow-x:clip}.bb .grip{flex:none;height:12px;background:linear-gradient(#f7f7f3,#8f8f86);width:100vw;margin-left:calc(10px - 100vw)}
-.bb .col{flex:none;width:12px;height:44px;border-radius:3px;background:linear-gradient(#fbfbf7,#7d7d75)}
-#sl{position:relative;flex:1;height:100%;display:flex;align-items:center;gap:2px}
-#sl::before{content:"";position:absolute;inset:calc(50% - 12px) 0 auto 0;height:24px;border-radius:0 5px 5px 0;background:linear-gradient(#fbfbf7,#94948b)}
-#hero #sl button{position:relative;flex:none;min-height:0;padding:0;border:0;border-radius:8px;color:#fff;font:800 22px/1 var(--head);overflow:hidden;box-shadow:inset 3px 0 rgb(255 255 255/.28),inset -4px 0 rgb(0 0 0/.25);transition:transform .15s}
-#hero #sl button:hover{transform:translateY(-4px)}
-.w4{height:100%;background:#cf1f36}.w3{height:86%;background:#1d46c9}.w2{height:70%;background:#2a271d}.w1{height:52%;background:#14784a}
-.mac{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
-.mac b{display:block;font:800 clamp(18px,5vw,26px)/1 var(--head);white-space:nowrap}.mac span{font-size:14px}.mac i{display:block;height:8px;margin-top:6px;border-radius:4px;background:rgb(23 21 14/.18);overflow:hidden}
-.mac i::after{content:"";display:block;height:100%;width:var(--v,0%);background:var(--on);border-radius:4px}
-</style>
 <section id="hero">
   <div class="nav"><button id="prev" aria-label="Предыдущий день">‹</button><h1 id="day">Сегодня</h1><button id="next" aria-label="Следующий день">›</button></div>
-  <div class="sum"><div><div id="bigl">Съедено, ккал</div><div id="big">0</div></div><div id="sub"></div></div>
+  <div class="sum"><div><div id="bigl">Съедено, ккал</div><div id="big">0</div></div><div class="side"><svg id="sk" viewBox="0 0 100 112" aria-hidden="true" stroke="#141416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><g class="hair"><path fill="#4fff00" d="M29 48L20 20l13 9L36 5l11 19L56 0l6 24L75 8l-2 23 13-7-13 25z"/></g><path fill="#c6c6ca" d="M17 70C13 44 32 36 50 36s37 8 33 34c-1 8-6 12-11 14v18H28V84c-5-2-10-6-11-14z"/><path fill="none" d="M39 92v10M50 92v10M61 92v10"/><path fill="#141416" d="M50 73l-5 9h10z"/><g class="no" fill="none" stroke-width="6"><path d="M28 56l13 13M41 56L28 69M59 56l13 13M72 56L59 69"/></g><g class="ok"><circle cx="35" cy="63" r="9" fill="#141416"/><circle cx="65" cy="63" r="9" fill="#141416"/><g fill="#4fff00" stroke="none"><circle cx="36" cy="62" r="4"/><circle cx="66" cy="62" r="4"/></g></g><path fill="none" stroke="#f1f1f3" stroke-width="3" d="M86 74a5 5 0 1 1 5 5l-5 18a4 4 0 0 0 8 1l3-14"/></svg><div id="sub"></div></div></div>
   <button id="setgoal" hidden>Задать цель, 20 секунд</button>
   <div class="bb" role="group" aria-label="Приёмы пищи на грифе"><i class="grip"></i><i class="col"></i><div id="sl"></div></div>
   <div class="mac" id="mac"></div>
 </section>
 
-<style>
-#in{padding-block:22px}
-#say{min-height:100px;resize:vertical;font-size:17px;border-color:var(--ink)}
-#in .row{margin-top:10px}#in .go{flex:1;min-width:130px;min-height:52px;font-size:17px}
-.big{min-height:52px;display:flex;align-items:center;gap:8px}
-#see{list-style:none;margin:8px 0 0;padding:0;font-size:15px}#see li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}#see .no{color:light-dark(#b0142b,#ff8c98)}
-#ai{margin-top:14px;font-size:15px}#ai summary{cursor:pointer;font-weight:600;padding-block:8px}#ai p{max-width:62ch}#ai button{margin-top:10px}
-#hint{font-size:14px;flex:1}#man{border-color:var(--line);font-size:15px;padding-inline:12px}
-</style>
 <section id="in">
   <textarea id="say" aria-label="Что съел" placeholder="Гречка 200, курица 150, 2 яйца"></textarea>
   <ul id="see" aria-live="polite"></ul>
@@ -81,15 +126,6 @@ label{display:block;font-size:14px;font-weight:500}label>input,label>select{marg
   </details>
 </section>
 
-<style>
-#fast{background:var(--soft)}
-.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:14px}
-.chips button{display:flex;flex-direction:column;justify-content:space-between;text-align:left;padding:10px 12px;background:var(--bg);border-color:var(--line);font-weight:500;font-size:15px;line-height:1.25;gap:6px}
-.chips button:hover{border-color:var(--ink)}.chips b{font:800 22px/1 var(--head)}
-.chips small{font-size:13px;font-weight:400;color:var(--dim)}
-#fast h3{font:800 24px/1.1 var(--head);margin-top:20px}
-#more{margin-top:14px}
-</style>
 <section id="fast">
   <h2>Одним тапом</h2>
   <div class="chips" id="chips"></div>
@@ -97,28 +133,11 @@ label{display:block;font-size:14px;font-weight:500}label>input,label>select{marg
   <div id="ideas"></div>
 </section>
 
-<style>
-#list{margin-top:10px}
-.m{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 0;font-weight:400;align-items:start}
-.m .dot{width:14px;height:34px;border-radius:4px;margin-top:2px;box-shadow:0 0 0 1px var(--line)}.m .dot.w4,.m .dot.w3,.m .dot.w2,.m .dot.w1{height:34px}
-.m b{font-weight:600}.m p{font-size:14px;color:var(--dim);line-height:1.4}.m .k{font:800 28px/1 var(--head);text-align:right}
-.empty{padding:18px 0}.empty button{margin-top:12px}
-</style>
 <section id="meals">
   <h2 id="mh">Съедено</h2>
   <div id="list"></div>
 </section>
 
-<style>
-#week{background:var(--soft)}
-#wk{position:relative;display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;height:190px;margin-top:34px}
-#wk button{display:flex;flex-direction:column;justify-content:end;align-items:stretch;padding:0;border:0;border-radius:4px;font:700 15px/1 var(--head);height:190px}
-#wk i{display:block;background:var(--blue);border-radius:4px 4px 0 0;min-height:2px}#wk span{padding-top:6px;height:24px;flex:none;text-align:center;color:var(--dim)}
-#wk .on span{color:var(--ink);text-decoration:underline;text-underline-offset:3px}#wk .hole i{background:var(--line)}
-#gl{position:absolute;left:0;right:0;border-top:2px dashed var(--ink);pointer-events:none}#gl em{position:absolute;right:0;bottom:3px;font:700 16px/1 var(--head)}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:18px}th,td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right;font-size:15px;white-space:nowrap}
-th{font-size:13px;font-weight:500;color:var(--dim)}th:first-child,td:first-child{text-align:left;padding-left:0}th:last-child,td:last-child{padding-right:0}
-</style>
 <section id="week">
   <h2>14 дней</h2>
   <p id="wks" style="margin-top:6px"></p>
@@ -127,12 +146,6 @@ th{font-size:13px;font-weight:500;color:var(--dim)}th:first-child,td:first-child
   <button id="copy" style="display:block;margin-top:14px;margin-inline:0">Скопировать для Excel</button>
 </section>
 
-<style>
-.wt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:14px;align-items:start}
-.wt form{display:flex;gap:10px}.wt form input{max-width:140px}
-#wv{margin-top:14px}#wb{margin-top:12px}
-#wc{display:block;width:100%;height:190px}#wc text{font:700 17px var(--head);fill:var(--ink)}
-</style>
 <section id="weight">
   <h2>Вес</h2>
   <div class="wt">
@@ -144,13 +157,6 @@ th{font-size:13px;font-weight:500;color:var(--dim)}th:first-child,td:first-child
   </div>
 </section>
 
-<style>
-#goal{background:var(--hero);color:var(--on)}#goal button:not(.go){border-color:var(--on)}#goal input,#goal select{background:#fff;color:#17150e;border-color:rgb(23 21 14/.35);color-scheme:light}
-#gf{margin-top:14px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.g .wide{grid-column:1/-1}
-#goal h3{font:800 24px/1.1 var(--head);margin:22px 0 10px}#goal .go{margin-top:16px;min-height:52px}
-#goal .src{font-size:14px;margin-top:18px;max-width:70ch}
-@media(min-width:760px){#gf .g{grid-template-columns:repeat(4,minmax(0,1fr))}.g .wide{grid-column:span 2}}
-</style>
 <section id="goal">
   <h2>Цель на день</h2>
   <form id="gf">
@@ -177,15 +183,6 @@ th{font-size:13px;font-weight:500;color:var(--dim)}th:first-child,td:first-child
   <div class="row" style="margin-top:12px"><button id="bk-save">Сохранить копию</button><button id="bk-load">Загрузить копию</button></div><input id="bk-file" type="file" accept=".json,application/json,text/plain" hidden>
 </section>
 
-<style>
-dialog{width:min(520px,calc(100vw - 24px));max-height:92dvh;overflow:auto;border:0;border-radius:16px;padding:20px;background:var(--bg);color:var(--ink)}dialog::backdrop{background:rgb(0 0 0/.55)}
-dialog .g{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}dialog .g.two{grid-template-columns:repeat(2,minmax(0,1fr))}dialog .g input{padding-inline:8px}
-#e-items{font-size:14px;margin:12px 0 0;padding:0;list-style:none}#e-items li{display:flex;align-items:center;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}#e-items span:first-child{flex:1}#e-items input{width:76px;flex:none;text-align:right}#e-items b{flex:none;width:74px;text-align:right;font-weight:500}
-#e-x{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}#e-x button{padding:4px;border-color:var(--line)}
-dialog .row{margin-top:14px}dialog .fix{display:flex;gap:8px;margin-top:6px}.fix input{flex:1}.fix button{flex:none;padding-inline:12px}dialog p{margin-top:12px;font-size:14px}
-#toast{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);display:flex;gap:12px;align-items:center;padding:8px 8px 8px 16px;border-radius:12px;background:var(--ink);color:var(--bg);z-index:9;font-size:15px}
-#toast button{border-color:transparent;text-decoration:underline;padding-inline:10px}#toast span{padding-block:8px}
-</style>
 <dialog id="ed" aria-label="Запись">
   <form id="ef" method="dialog">
     <label>Что это<input id="e-name" autocomplete="off"></label>
@@ -197,13 +194,6 @@ dialog .row{margin-top:14px}dialog .fix{display:flex;gap:8px;margin-top:6px}.fix
     <div class="row"><button class="go" id="e-save">Сохранить</button><button type="button" id="e-fav">В «Одним тапом»</button><button type="button" id="e-del">Удалить</button><button type="button" id="e-no">Закрыть</button></div>
   </form>
 </dialog>
-<style>
-#bc h2{font-size:28px}#b-cam{position:relative;margin-top:12px;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:4/3}#b-cam video{width:100%;height:100%;object-fit:cover;display:block}
-#b-cam i{position:absolute;left:8%;right:8%;top:50%;height:3px;background:#ff3b52}
-#b-find{display:grid;gap:12px;margin-top:14px}#b-find .fix{margin:0}#b-form h3{font:600 14px/1.3 "Golos Text",sans-serif;margin:14px 0 0}
-#b-q{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}#b-q button{border-color:var(--line);padding:6px 12px}
-#b-sum{font-size:15px}#b-sum b{font:800 34px/1 var(--head)}#bc label{margin-top:12px}#bc .g label{margin:0}
-</style>
 <dialog id="bc" aria-label="Штрихкод">
   <h2>Штрихкод</h2>
   <div id="b-cam" hidden><video id="b-v" playsinline muted></video><i></i></div>
@@ -433,6 +423,7 @@ function hero(){
  $('bigl').textContent=!g?'Съедено, ккал':over?'Цель взята, сверху ккал':'Осталось съесть, ккал';
  $('big').textContent=n0(!g?s.kcal:Math.abs(left));
  $('sub').innerHTML=g?`съедено ${n0(s.kcal)}<br>из ${n0(g.kcal)}`:'';
+ $('hero').style.setProperty('--p',Math.min(1,s.kcal/(g?g.kcal:2800)).toFixed(3));$('hero').classList.toggle('full',!!over);
  const max=Math.max(g?g.kcal:2800,s.kcal);
  $('sl').innerHTML=ms.filter(m=>num(m.kcal)>0).map(m=>{const w=num(m.kcal)/max*100;return `<button class="${cls(num(m.kcal))}" data-id="${esc(m.id)}" style="width:calc(${w.toFixed(2)}% - 2px)" title="${esc(m.name)}, ${n0(num(m.kcal))} ккал" aria-label="${esc(m.name)}, ${n0(num(m.kcal))} ккал">${w>9?n0(num(m.kcal)).replace(/\s/g,''):''}</button>`}).join('');
  $('mac').innerHTML=[['Белок','p'],['Жир','f'],['Углеводы','c']].map(([n,k])=>`<div><b>${n0(s[k])}${g?' / '+n0(g[k]):''} г</b><span>${n}</span>${g?`<i style="--v:${Math.min(100,s[k]/(g[k]||1)*100).toFixed(1)}%"></i>`:''}</div>`).join('');
@@ -472,7 +463,7 @@ function weight(){
 function draw(){const s=$('wc'),ws=S.weights.slice().sort((a,b)=>a.date.localeCompare(b.date)).slice(-40),W=s.clientWidth,H=190;if(!W||ws.length<2)return;
  const y=ws.map(w=>w.kg),lo=Math.min(...y),hi=Math.max(...y),r=Math.max(hi-lo,1),X=w=>14+gap(ws[0].date,w.date)/(gap(ws[0].date,ws.at(-1).date)||1)*(W-28),Y=k=>H-46-(k-lo)/r*(H-86);
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);const a=ws[0],z=ws.at(-1),o={day:'numeric',month:'short'};
- s.innerHTML=`<line x1="0" x2="${W}" y1="${H-26}" y2="${H-26}" stroke="var(--line)"/><polyline fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round" points="${ws.map(w=>X(w).toFixed(1)+','+Y(w.kg).toFixed(1)).join(' ')}"/>`+ws.map(w=>`<circle cx="${X(w).toFixed(1)}" cy="${Y(w.kg).toFixed(1)}" r="5" fill="var(--blue)" stroke="var(--bg)" stroke-width="2"><title>${fd(w.date,o)}: ${n1(w.kg)} кг</title></circle>`).join('')+`<text x="2" y="${Y(a.kg)-13}">${n1(a.kg)}</text><text x="${W-2}" y="${Y(z.kg)-13}" text-anchor="end">${n1(z.kg)} кг</text><text x="2" y="${H-6}">${fd(a.date,o)}</text><text x="${W-2}" y="${H-6}" text-anchor="end">${fd(z.date,o)}</text>`}
+ s.innerHTML=`<line x1="0" x2="${W}" y1="${H-26}" y2="${H-26}" stroke="var(--line)"/><polyline fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linejoin="round" points="${ws.map(w=>X(w).toFixed(1)+','+Y(w.kg).toFixed(1)).join(' ')}"/>`+ws.map(w=>`<circle cx="${X(w).toFixed(1)}" cy="${Y(w.kg).toFixed(1)}" r="6" fill="var(--g)" stroke="var(--k)" stroke-width="2.5"><title>${fd(w.date,o)}: ${n1(w.kg)} кг</title></circle>`).join('')+`<text x="2" y="${Y(a.kg)-13}">${n1(a.kg)}</text><text x="${W-2}" y="${Y(z.kg)-13}" text-anchor="end">${n1(z.kg)} кг</text><text x="2" y="${H-6}">${fd(a.date,o)}</text><text x="${W-2}" y="${H-6}" text-anchor="end">${fd(z.date,o)}</text>`}
 const all=()=>{hero();chips();list();week();weight()};
 new ResizeObserver(()=>draw()).observe($('wc'));
 
